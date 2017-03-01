@@ -1,0 +1,1 @@
+"Example cluster analysis of 96 MALDI-TOF mass spectra of four different bacteria species (incl. peak selection) - see the vignette (PDF) and corresponding R code. [Vignette](https://raw.githubusercontent.com/sgibb/MALDIquantExamples/master/inst/doc/species.pdf?raw=true)"
